@@ -154,7 +154,7 @@ export default function App() {
             }}
             className="font-serif-display text-[1.05rem] sm:text-xl font-semibold text-[#7F213F] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C89D54] rounded"
           >
-            For Sally Njangi
+            For Sally Sarah
           </a>
 
           <nav
@@ -267,7 +267,7 @@ export default function App() {
                 aria-hidden="true"
               />
               <span className="ribbon-gold relative z-10 px-5 sm:px-9 py-1.5 rounded-sm font-serif-display italic font-semibold text-base sm:text-xl text-[#4B2718] tracking-wide">
-                Lady Pastor Sally Njangi
+                Lady Pastor Sally Sarah
               </span>
               <span
                 className="hidden sm:block w-5 h-7 -ml-2 bg-[#B58638] transform skew-y-6 rounded-r-sm opacity-90 shrink-0"

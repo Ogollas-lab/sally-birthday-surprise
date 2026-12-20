@@ -83,7 +83,7 @@ export const FinalCelebration: React.FC<FinalCelebrationProps> = ({
           id="final-celebration-heading"
           className="font-serif-display font-semibold fluid-finale-title tracking-[0.04em] text-[#FFF8EC] text-balance"
         >
-          HAPPY BIRTHDAY, SALLY NJANGI!
+          HAPPY BIRTHDAY, SALLY SARAH!
         </h2>
 
         <div className="my-6">
