@@ -1,0 +1,6 @@
+{
+  "name": "Happy Birthday, Lady Pastor Sally",
+  "description": "A bespoke interactive digital birthday celebration, heartfelt letter, special prayer, and musical keepsake honouring Lady Pastor Sally Njangi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
